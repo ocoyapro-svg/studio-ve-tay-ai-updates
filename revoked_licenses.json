@@ -1,5 +1,11 @@
 {
-  "updated_at": "2026-12-16T14:20:27",
-  "revoked_keys": {},
+  "updated_at": "2026-12-23T09:21:05",
+  "revoked_keys": {
+    "SVT2-PRO-LIFE-AB25A718-74KY73VMEO3SB3FQZE3QYEHIXW2IH3EQIJYIE37AEDKA6J2NHQYFQ5AWW243NQBI4BBJQ4AU4L4H3YMIJNVOREXOONDJDOGCCN6JKCA": {
+      "reason": "Vi phạm điều khoản bản quyền / chia sẻ trái phép",
+      "revoked_at": "2026-12-23 09:21:05",
+      "customer": "Thuận Vũ 2"
+    }
+  },
   "revoked_machines": {}
 }
